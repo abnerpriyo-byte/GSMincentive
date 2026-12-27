@@ -1,0 +1,10 @@
+{
+  "name": "GSM Incentive Calculator",
+  "short_name": "GSM Incentive",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0f12",
+  "theme_color": "#111111",
+  "description": "Offline GSM incentive calculator. No salary or payroll data.",
+  "icons": []
+}
